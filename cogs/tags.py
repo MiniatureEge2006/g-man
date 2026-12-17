@@ -6189,7 +6189,7 @@ class Tags(commands.Cog):
                     messages.append({"role": "user", "content": ref_message_content})
                 messages.append({"role": "user", "content": user_content})
 
-                base_url = bot_info.data.get("llama_base_url", "http://localhost:8080")
+                base_url = bot_info.data.get("llama_base_url", "http://localhost:9931")
                 api_key = bot_info.data.get("llama_api_key")
 
                 headers = {"Content-Type": "application/json"}

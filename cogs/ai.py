@@ -721,7 +721,7 @@ class AI(commands.Cog):
         EDIT_INTERVAL = 2
         PLACEHOLDER = "*Generating...*"
 
-        base_url = bot_info.data.get("llama_base_url", "http://localhost:8080")
+        base_url = bot_info.data.get("llama_base_url", "http://localhost:9931")
         api_key = bot_info.data.get("llama_api_key")
         headers = {
             "Content-Type": "application/json",
@@ -868,7 +868,7 @@ class AI(commands.Cog):
         model_name: Optional[str] = None,
         tools: list = None,
     ) -> dict:
-        base_url = bot_info.data.get("llama_base_url", "http://localhost:8080")
+        base_url = bot_info.data.get("llama_base_url", "http://localhost:9931")
         api_key = bot_info.data.get("llama_api_key")
         headers = {
             "Content-Type": "application/json",
